@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Arus — Navigasi Satu Tangan",
+  "short_name": "Arus",
+  "description": "Aplikasi peta dan navigasi mobile satu tangan dengan dukungan mode offline dan berbagi lokasi berbasis kode.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#12161C",
+  "theme_color": "#165CE5",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

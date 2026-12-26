@@ -1,0 +1,6 @@
+{
+  "name": "Arus",
+  "description": "Konsep UI/UX aplikasi peta dan navigasi HP satu tangan dengan desain minimalis, mode gelap otomatis, tipografi besar, dan kontrol thumb zone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

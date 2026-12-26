@@ -1,0 +1,15 @@
+{
+  "appId": "id.arus.navigasi",
+  "appName": "Arus",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#12161C"
+  },
+  "ios": {
+    "backgroundColor": "#12161C",
+    "contentInset": "automatic"
+  }
+}
